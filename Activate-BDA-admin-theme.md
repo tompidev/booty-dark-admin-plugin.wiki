@@ -1,6 +1,9 @@
 This is very simple in the new version of the plugin. (since v1.3.0)
+
 One click is enough!
+
 The plugin will not work if one of the prerequisites is not met.
+
 The first time you run the plugin, a routine runs to check the conditions required for the plugin to run, which are as follows:
 * Bludit version 3.x or newer
 * PHP version 5.6 or newer
