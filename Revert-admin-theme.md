@@ -1,3 +1,5 @@
+This wiki page presents you how you can revert BDA admin theme to another installed admin theme (since v1.3.0)
+
 If you don't like the BDA admin theme and want to restore it to the original admin theme, or if you have another admin theme, you can do it with a single click.
 
 ### Why is it so secure and simple?
