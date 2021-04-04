@@ -15,6 +15,8 @@ If any of the above is not met, the program will display information text, the t
 
 If all conditions are met, the theme will be activated and the plugin will be ready to use.
 
+![Are met](https://www.dropbox.com/s/pkt26etjrs2mkli/plugin-checklist-activation.png?raw=1)
+
 ![System requirements is met](https://i.imgur.com/3repYUH.png)
 
 To see how it works live, [watch this video](https://tompidev.tinytake.com/tt/NTI1MjI4NV8xNjQyNDQ5NQ)
