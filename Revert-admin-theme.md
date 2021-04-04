@@ -18,4 +18,4 @@ Open the BDA plugin and then...
 ### WARNING!
 If you reset the theme to another one, the BDA plugin will lose its meaning and will no longer work!
 
-To see how it works live, watch this video
+To see how it works live, [watch this video](https://tompidev.tinytake.com/tt/NTI1MjI4NV8xNjQyNDQ5NQ)
