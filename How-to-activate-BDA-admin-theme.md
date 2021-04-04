@@ -17,4 +17,4 @@ If all conditions are met, the theme will be activated and the plugin will be re
 
 ![System requirements is met](https://i.imgur.com/3repYUH.png)
 
-For more info please take a look on this [VIDEO](https://tompidev.tinytake.com/tt/NTI1MjI4NV8xNjQyNDQ5NQ)
+To see how it works live, [watch this video](https://tompidev.tinytake.com/tt/NTI1MjI4NV8xNjQyNDQ5NQ)
