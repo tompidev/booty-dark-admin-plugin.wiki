@@ -11,7 +11,7 @@ The first time you run the plugin, a routine runs to check the conditions requir
 
 If any of the above is not met, the program will display information text, the theme cannot be activated, and the plugin cannot be used.
 
-![System requirements is not met](https://www.dropbox.com/s/pkt26etjrs2mkli/plugin-checklist-activation.png)
+![System requirements is not met](https://i.imgur.com/pdgSOqF.png)
 
 ![System requirements is not met](https://tompidev.com/bl-content/uploads/pages/e781c1e31ca5ef9d468e44d8c398c80b/plugin-checklist-download.png)
 
