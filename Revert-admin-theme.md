@@ -5,7 +5,7 @@ If you don't like the BDA admin theme and want to restore it to the original adm
 ### Why is it so secure and simple?
 * no need to open and modify the database file
 * you can do this anytime
-* you can choose between your installed admin theme
+* you can choose between your installed admin themes
 * your site will still be secure (you lose no data)
 
 ### How to do this?
